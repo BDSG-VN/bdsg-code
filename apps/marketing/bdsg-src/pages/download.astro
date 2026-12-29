@@ -1,0 +1,5 @@
+---
+import Layout from "../layouts/Layout.astro";
+const platforms=[["Windows","x64 / ARM64"],["macOS","Apple silicon / Intel"],["Linux","x64 / ARM64"],["iOS","iPhone / iPad"],["Android","Điện thoại / máy tính bảng"]];
+---
+<Layout title="Tải xuống — BDSG Code"><div class="wrap"><div class="eyebrow">Ứng dụng đa nền tảng</div><h1>Tải BDSG Code</h1><p>Chúng tôi chỉ cung cấp bản tải xuống mang thương hiệu BDSG khi đã xác minh mã nguồn, bản dựng và phát hành. Các bản cài dưới đây chưa phát hành.</p><div class="grid">{platforms.map(([name,detail])=><article class="card"><span class="tag">SẮP CÓ</span><h2>{name}</h2><p>{detail}</p><span class="button disabled">Chưa có bản phát hành BDSG</span></article>)}</div><div class="card" style="margin-top:24px"><h3>Bản gốc của dự án mã nguồn mở</h3><p>Các bản phát hành T3 Code thuộc nhà phát triển upstream, không phải bản phát hành BDSG.</p><a class="button" href="https://github.com/pingdotgg/t3code/releases/tag/v0.1.18" rel="noreferrer">Xem bản upstream v0.1.18 ↗</a></div></div></Layout>
