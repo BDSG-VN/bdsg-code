@@ -32,6 +32,11 @@ export function HostedEmptyState() {
               {APP_DISPLAY_NAME}
             </span>
           </div>
+          {!cloudEnabled ? (
+            <span className="text-xs text-muted-foreground">
+              BDSG Code · Bản web độc lập / Unofficial web client
+            </span>
+          ) : null}
         </WorkspacePageHeader>
 
         <Empty className="flex-1">
@@ -49,6 +54,16 @@ export function HostedEmptyState() {
               )}
             </EmptyDescription>
           </EmptyHeader>
+          {!cloudEnabled ? (
+            <p className="max-w-sm text-center text-xs text-muted-foreground">
+              Chỉ kết nối với máy tính của chính bạn hoặc máy bạn được phép sử dụng.
+              BDSG Code không cấp quyền truy cập máy chủ BDSG. Bản phát triển độc lập dựa trên
+              mã nguồn T3 Code (MIT), không liên kết hoặc được T3 Tools, Inc. bảo trợ.
+              <br />
+              Connect only to a computer you own or are authorized to use.
+              Unofficial fork, not affiliated with T3 Tools, Inc.
+            </p>
+          ) : null}
           <EmptyContent>
             {localEnvironmentOff ? (
               <Button render={<Link to="/settings/connections" />} size="sm">
@@ -165,7 +180,7 @@ function RunOnComputer({ command }: { readonly command: string }) {
         target="_blank"
         rel="noreferrer noopener"
       >
-        <T>Or download the desktop app</T>
+        <T>Or download the desktop app</T> (T3 Code upstream)
       </a>
     </>
   );
