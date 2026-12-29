@@ -5873,18 +5873,18 @@
     "s"
   ],
   "b153ba11b13829e6": [
-    "Approve this device on ",
+    "Phê duyệt thiết bị trên ",
     [
       "host"
     ],
-    ". It shows code ",
+    ". Máy hiện mã ",
     [
       "verificationCode"
     ],
     "."
   ],
   "f2364cf2e915fb11": "Could not create the websocket authorization proof.",
-  "fa218ed09d743bea": "Your cloud sign-in changed. Sign in again to authorize the environment.",
+  "fa218ed09d743bea": "Phiên đăng nhập đám mây đã thay đổi. Đăng nhập lại để cấp quyền cho môi trường.",
   "b333695edbedd54d": "Waiting for the T3 Connect sign-in to load.",
   "84d2e00915e85ac4": "Could not create the environment authorization proof.",
   "bb92b468263bf828": "Could not load the environment authorization key.",
@@ -5904,12 +5904,12 @@
     " to connect."
   ],
   "061db4286660c980": "Thiết bị này đang ngoại tuyến",
-  "7ada273df5553bca": "This device is still loading its T3 Connect sign-in",
+  "7ada273df5553bca": "Đang tải phiên đăng nhập dịch vụ Connect trên thiết bị",
   "bc1e9f13486ec3a5": [
     [
       "host"
     ],
-    " is waiting for someone to approve this device"
+    " đang chờ ai đó phê duyệt thiết bị này"
   ],
   "48914c27b7c236c1": [
     [
@@ -5917,12 +5917,12 @@
     ],
     " runs an older T3 Code"
   ],
-  "1264a8595d7f54c0": "This device's clock is off",
+  "1264a8595d7f54c0": "Đồng hồ của thiết bị không chính xác",
   "7f1fbbeca06af652": [
     [
       "host"
     ],
-    " is not linked to your T3 Connect account"
+    " chưa liên kết với tài khoản Connect của bạn"
   ],
   "a74cb03733de05dd": "T3 Connect trả về lỗi",
   "1c4e7e2f24933ff0": [
@@ -5989,15 +5989,15 @@
     ],
     " did not answer in time"
   ],
-  "0e7c41f9168ff3d4": "This device could not prepare the connection",
-  "232d79ff914c910d": "T3 Connect did not accept this device's sign-in",
-  "c987a6d0235cc6c4": "This device can't reach T3 Connect",
+  "0e7c41f9168ff3d4": "Thiết bị không thể chuẩn bị kết nối",
+  "232d79ff914c910d": "Dịch vụ Connect không chấp nhận phiên đăng nhập của thiết bị",
+  "c987a6d0235cc6c4": "Thiết bị không thể kết nối dịch vụ Connect",
   "8f820ec6dbabefd2": [
-    "This device can't reach ",
+    "Thiết bị không thể truy cập đường hầm của ",
     [
       "host"
     ],
-    "'s tunnel"
+    ""
   ],
   "5ec39810fe974f5c": [
     "T3 Connect could not reach ",
@@ -6007,11 +6007,11 @@
     "'s tunnel"
   ],
   "51ae508ed80acee6": [
-    "T3 Code on ",
+    "Máy chủ tương thích trên ",
     [
       "host"
     ],
-    " did not accept this device"
+    " không chấp nhận thiết bị này"
   ],
   "0bdc021cb93821d7": [
     "T3 Code on ",
@@ -6042,11 +6042,11 @@
     "."
   ],
   "da67210520c11ad7": [
-    "On a device already connected to ",
+    "Trên thiết bị đã kết nối với ",
     [
       "host"
     ],
-    ", open Settings > Sharing & access and approve this device."
+    ", mở Cài đặt > Chia sẻ và quyền truy cập để phê duyệt thiết bị này."
   ],
   "f3e316ff9ac84c8f": [
     "Or run `t3 auth connect-device approve ",
@@ -6067,13 +6067,13 @@
     "."
   ],
   "1bac9f2b328d0f1a": [
-    "Turn on automatic date and time on this device and on ",
+    "Bật ngày giờ tự động trên thiết bị và trên ",
     [
       "host"
     ],
-    ", then retry."
+    ", rồi thử lại."
   ],
-  "959db46811a67482": "Check that this device is signed in to the same T3 Connect account as the host.",
+  "959db46811a67482": "Kiểm tra thiết bị dùng cùng tài khoản Connect với máy chủ.",
   "08623649139481e8": [
     "On ",
     [
@@ -6128,23 +6128,23 @@
   ],
   "66be29976146fa46": "Khởi động lại T3 Code trên thiết bị này.",
   "a06bdd94d9a766d7": [
-    "If it keeps failing, remove ",
+    "Nếu lỗi tiếp diễn, gỡ ",
     [
       "host"
     ],
-    " from this device and add it again."
+    " khỏi thiết bị rồi thêm lại."
   ],
   "a300aff809415eee": "Đăng xuất khỏi T3 Connect rồi đăng nhập lại.",
-  "e074b845dd506894": "Check this device's internet connection.",
+  "e074b845dd506894": "Kiểm tra kết nối Internet của thiết bị này.",
   "886730f4461ac81a": "A VPN, firewall, or ad blocker on this device can block T3 Connect.",
-  "78e71c35396e1200": "A VPN, firewall, or DNS filter on this device can block the tunnel.",
+  "78e71c35396e1200": "VPN, tường lửa hoặc bộ lọc DNS có thể chặn đường hầm trên thiết bị này.",
   "1a91e028fcc66d25": "Try another network, or add a direct route such as a Tailscale address.",
   "a13e24621d73dee1": [
-    "This device's sign-in to ",
+    "Phiên đăng nhập của thiết bị tới ",
     [
       "host"
     ],
-    " expired or was revoked. Pair it again with a new pairing link from ",
+    " đã hết hạn hoặc bị thu hồi. Ghép đôi lại bằng liên kết mới từ ",
     [
       "host"
     ],
@@ -6216,7 +6216,7 @@
   "0a923bdf389555ac": "The environment credential does not grant the required access.",
   "b554ce38015db36b": "The environment rejected the authentication request.",
   "db50d2b507e02eee": "The environment endpoint could not be found.",
-  "4ae4eca99dafb0dc": "This device is waiting for approval on the host.",
+  "4ae4eca99dafb0dc": "Thiết bị này đang chờ phê duyệt trên máy chủ.",
   "c168c9fffdde7ad8": "The environment could not authorize the connection.",
   "306dc7a7b3d1ea18": [
     [
@@ -6663,7 +6663,7 @@
     "."
   ],
   "35348754fe18ee78": [
-    "Failed to fetch remote environment endpoint ",
+    "Không thể truy cập điểm kết nối môi trường ",
     [
       "url"
     ],
@@ -7545,7 +7545,7 @@
   "990b6a78dc878559": "Tối thiểu",
   "d4c47b2921ebb786": "Đầy đủ",
   "928306326d4ebe04": "Sends no usage data, error reports or diagnostics.",
-  "e2975947d89f00fb": "Sends basic usage data, such as the providers and models you use.",
+  "e2975947d89f00fb": "Gửi dữ liệu sử dụng cơ bản, chẳng hạn nhà cung cấp và mô hình bạn sử dụng.",
   "22f223ff60f70712": "Also sends error reports, performance data and custom model names.",
   "501567d807c92c56": "T3 Code is open source. Telemetry tells us how many people use it and which providers and models they use.",
   "f5655e9e3559a718": "Working",
@@ -8262,7 +8262,7 @@
     ]
   ],
   "5bd53cc3c8ecec50": "Đang tải môi trường",
-  "06a6837ef2355d03": "Checking saved environments on this device.",
+  "06a6837ef2355d03": "Đang kiểm tra các môi trường đã lưu trên thiết bị này.",
   "476fd625ccf17b09": "Chưa kết nối môi trường nào",
   "e5739bec88e46560": "Add an environment to load projects and start coding sessions.",
   "b0a2aea74890dbd9": "Environment unavailable",
@@ -10546,7 +10546,7 @@
   "81cddad25a0e45f4": "An archive path is too long to preview.",
   "a8d5b9d8311f2ff6": "The expanded archive exceeds the preview size or compression ratio limit.",
   "3f88500d7601f8a7": "Tệp này yêu cầu mật khẩu.",
-  "92b38d7625968c1e": "Incorrect password. Try again.",
+  "92b38d7625968c1e": "Mật khẩu không đúng. Thử lại.",
   "8ef0298ad4b4bc51": "This file uses encryption that the preview cannot open.",
   "87d593f7d18f1d57": "This is not a readable ZIP archive.",
   "baeb1c0595509188": "Unsupported ZIP64 directory.",
@@ -10588,7 +10588,7 @@
   "e1b7c11173f4c01a": "Thiết lập hoặc thay thế T3 Connect, gồm đơn vị phát hành thông tin ghép nối đáng tin cậy.",
   "b71c623f6b725126": "Connect to this environment to view this session’s permissions.",
   "e15223b5e89cdd51": "This environment did not accept your session. Reconnect to try again.",
-  "599f8a0035749616": "Could not verify your permissions. Retrying automatically.",
+  "599f8a0035749616": "Chưa xác minh được quyền của bạn. Đang tự động thử lại.",
   "1b394c980ee7868d": "Checking permissions…",
   "25d6c1f546c3d157": "Document template",
   "b95a220c0339e4a2": "Presentation template",
@@ -11647,7 +11647,7 @@
   "834976cac23c4788": "Browser dialog",
   "8b792eeab644546b": "Dialog response",
   "c79c264491fe6fdf": "Username",
-  "87b0b4cbe64e9021": "Password",
+  "87b0b4cbe64e9021": "Mật khẩu",
   "3d000b56e95f3150": "Release control",
   "0633c3bcdcb95b2f": "Take control",
   "b8ba763621bcdd70": "The server's browser loaded this page but is not drawing it. Try reloading, or open the page in a browser on this computer.",
@@ -12581,7 +12581,7 @@
       "label"
     ]
   ],
-  "f0d4573b2e03e2a7": "Permissions",
+  "f0d4573b2e03e2a7": "Quyền hạn",
   "6443f220f6574402": [
     "Preview ",
     [
@@ -12590,7 +12590,7 @@
   ],
   "32fc3d65c651252d": "Confirm action",
   "ba27d9c3929e12cb": "This action requires your confirmation.",
-  "e74139c17fab1fa1": "Confirm",
+  "e74139c17fab1fa1": "Xác nhận",
   "4e1e3ca19a39d805": [
     "New device signed in to ",
     [
@@ -13336,9 +13336,9 @@
   "2f138fe15b316411": "Loading totals",
   "52a49c91029053f0": "Folder",
   "49ab62abc64e7594": "Default branch",
-  "105f99a4e5b6c362": "Files",
+  "105f99a4e5b6c362": "Tệp",
   "72c74536ea4cbbb4": "Xong",
-  "b0d6a54da63aa886": "Edit",
+  "b0d6a54da63aa886": "Sửa",
   "f780864e3218484a": "none",
   "df6dad594cd78417": "Excluded",
   "983426d3b3735ae3": "Commit message (optional)",
@@ -13369,20 +13369,20 @@
   "0ba14e4e920cfa00": "Hoặc tải ứng dụng máy tính",
   "0e79b7a6508a6286": "Then",
   "363b9991fa23d36b": [
-    "Skip the install if you already have ",
+    "Bỏ qua cài đặt nếu đã có ",
     {
       "t": "code",
       "i": 1,
       "c": "t3"
     },
-    ". If",
+    ". Nếu",
     " ",
     {
       "t": "code",
       "i": 2,
       "c": "t3"
     },
-    " is not found after installing, add the folder the installer names to your PATH."
+    " không được tìm thấy sau khi cài đặt, hãy thêm thư mục do trình cài chỉ định vào PATH."
   ],
   "ba27e7c4e7a7e907": "Unable to open keybindings file",
   "36c667ef3056f8c7": "Unknown error opening file.",
@@ -13976,7 +13976,7 @@
   "b9a80f392159f169": "Mute tab",
   "4aade0e144617518": "Trình duyệt",
   "e656320ba55dca04": "Terminal",
-  "e80ac53c256085a3": "Files",
+  "e80ac53c256085a3": "Tệp",
   "40fbe6a49d8e0c2b": "Diff",
   "3b14d39c5094189f": "Linked items",
   "1764defd1d3b1deb": "Thiết bị",
@@ -15469,7 +15469,7 @@
   "7f8696ec0b38b0db": "Run in the thread's worktree when the thread settles",
   "0396d0a4da08cc4f": "Stop this action when the thread settles",
   "186de0880630db0b": "Open preview automatically when this action runs",
-  "f02cb349294e714e": "Delete",
+  "f02cb349294e714e": "Xóa",
   "7c785ec68fc205f5": "Saving…",
   "374caa799474ba78": "Save changes",
   "e075244ca816ebf6": "Save action",
@@ -15523,7 +15523,7 @@
   "8f769eaef1b7d7e8": "Never",
   "53f81ff92ff07943": "Thread ID",
   "875235e18aff9e7e": "Archive thread",
-  "22cdd22bba830acc": "Delete",
+  "22cdd22bba830acc": "Xóa",
   "6ac6617c5cc58099": "Title generation failed.",
   "9c3335ce1b33fac4": "Failed to regenerate thread title",
   "c08c99c7d9ab54c8": [
@@ -16559,7 +16559,7 @@
   "4bb4b32106c1f2a9": "Recorded content before",
   "3c508acf751e65ff": "Recorded content after",
   "d3d4906c67de01ee": "File Explorer",
-  "3a046338454e5d36": "Files",
+  "3a046338454e5d36": "Tệp",
   "76711c22a3f59fcb": "Clipboard API is unavailable while copying error-report.",
   "7a679c7892b828b7": "Failed to copy error-report to the clipboard.",
   "207c38a9d85f6d9a": "An unexpected router error occurred.",
@@ -16815,7 +16815,7 @@
   "8083855caa76e0e9": "Agent sign-in",
   "d932b7ebd3eaf0d5": "Connecting to T3 Connect",
   "c676da8becd21c5a": "One moment while your account loads.",
-  "d6c43dfe20214413": "Sign in to approve",
+  "d6c43dfe20214413": "Đăng nhập để phê duyệt",
   "28febb238a1a8954": "Sign in to T3 Connect with the account this environment is linked to.",
   "f1002e7e5d33605c": "Use a sign-in code instead",
   "5913b58cf86d9b58": "Use another account",
@@ -16976,7 +16976,7 @@
     [
       "error"
     ],
-    " If the backend accepted this one-time token, request a new pairing link before retrying."
+    " Nếu máy chủ đã chấp nhận mã dùng một lần, hãy yêu cầu liên kết ghép đôi mới trước khi thử lại."
   ],
   "f5fb0b0689675a1d": "Backend paired",
   "62c756d18cdfaa1a": "Ghép nối thất bại",
@@ -17151,7 +17151,7 @@
   "971b21465081ce11": "Sending when ready",
   "80391d61ed9e0839": "Resume thread",
   "c15fea239e040477": "Open composer to compact and send",
-  "6ed1f6ebea9e3f63": "Send message",
+  "6ed1f6ebea9e3f63": "Gửi tin nhắn",
   "ec537f9a128255ed": "Snapshot is no longer available.",
   "ea6854b703167275": "The snapshot is not ready to copy.",
   "27462e1470f4846e": "Preparing voice input",
@@ -17454,7 +17454,7 @@
       "mode"
     ]
   ],
-  "77a5a402f217da4b": "Permissions",
+  "77a5a402f217da4b": "Quyền hạn",
   "6e389393e0a32fda": "Your next message starts a fresh session",
   "e037b5138d879a2a": "The agent won't see earlier messages in this thread.",
   "47d48991411b7be7": "Keep the current session",
@@ -17511,7 +17511,7 @@
   "3e6dabf84db3ba18": "Submit answers",
   "2e34de0062311a6e": "Submit answer",
   "3f3fb47cac945d51": "Stopping",
-  "e7bc4bcbd3a22324": "Stop generation",
+  "e7bc4bcbd3a22324": "Dừng tạo phản hồi",
   "5274e0fdc6fa45c5": "Stopping…",
   "54ecd49e45235577": "Interrupt",
   "b81daff902d87761": "Previous question",
@@ -18099,16 +18099,16 @@
     [
       "label"
     ],
-    " is not reachable from this device"
+    " không thể truy cập từ thiết bị này"
   ],
   "b21c1d0c74f1cffd": "Join a network it is on, such as its Tailscale network, and try again. You can keep reading here.",
   "8166890d0907697b": [
     [
       "label"
     ],
-    " needs a pairing code"
+    " cần mã ghép đôi"
   ],
-  "cef6c171c6d117e9": "Create one on it, then add it to this device as an environment.",
+  "cef6c171c6d117e9": "Tạo mã trên máy đó, sau đó thêm vào thiết bị này dưới dạng môi trường.",
   "d5604fd43cb6d42a": [
     "Open this thread on ",
     [
@@ -19014,7 +19014,7 @@
     }
   ],
   "58ac05b9fbce58ce": "Stopping...",
-  "4bf9327818b58241": "Stop",
+  "4bf9327818b58241": "Dừng",
   "b39e709c216e32ce": [
     "This thread last ran on ",
     {
@@ -19926,7 +19926,7 @@
   "d75da1327d7c4b27": "Add the agents' own copy",
   "0019e97b2f3494a0": "Turn on",
   "d9490cd0395a943f": "Turn off",
-  "be53fcb88a74fd09": "Edit",
+  "be53fcb88a74fd09": "Sửa",
   "505a2a9deaa8fa0e": "Đăng xuất",
   "b270daa51cf1d73d": [
     "Remove from ",
@@ -19981,7 +19981,7 @@
   "bc19acf16bc1916c": "App access request",
   "b7419ed1c775db7e": "Provider process is gone. Interrupt or restart the run to respond.",
   "d7dd8bda8962c48f": "Pasted text",
-  "799ec087e40f686e": "File",
+  "799ec087e40f686e": "Tệp",
   "070389481f9e36c9": "Sending attachment",
   "26f6de51334196e1": [
     "Preview ",
@@ -20459,7 +20459,7 @@
   "9b71ef8d48c55e91": "Microphone",
   "b526890a6850ee95": "Refresh microphones",
   "9ed5508f0bc1e2fa": "Other models",
-  "0bd010593ad7eac7": "Choose a model",
+  "0bd010593ad7eac7": "Chọn mô hình",
   "a749074814609067": "Download model",
   "49ded0dd78951482": "Needs an admin to download",
   "efd1be7cc04dd85d": [
@@ -21073,7 +21073,7 @@
   "57c5c4fe882f1167": "Remove attachments before choosing automatic routing, then attach them on the selected machine.",
   "f7f2709e6c390635": "Could not switch machine",
   "1d682d16a7fd7437": "This project is no longer available.",
-  "36a3e7febd54104c": "Checking machines…",
+  "36a3e7febd54104c": "Đang kiểm tra máy tính…",
   "74030afb758bbdd2": "Auto balance unavailable",
   "c1063e828b48acfd": "Could not force stop the agent",
   "ad38faa02e661207": "Turn stopped; the agent is still shutting down",
@@ -21485,7 +21485,7 @@
   "05ef30f104d234b1": "Relay offline",
   "d0ffdce542456c62": "Checking relay status…",
   "0ed43d49be8a8631": "Relay status unavailable",
-  "2972f2817ea47c52": "Connecting…",
+  "2972f2817ea47c52": "Đang kết nối…",
   "8ac7383058617d75": "Available",
   "4e2581faaf504db5": "Checking relay status",
   "26f1c8878ff5e122": "Adding…",
@@ -21511,7 +21511,7 @@
   "33a5b339776a29de": "Publish agent activity",
   "61b9f342dda10bd9": "Send activity from this environment to your mobile clients for push notifications and Live Activities.",
   "597e777d938cc3f1": "Require approval for new devices",
-  "24cb12984b89efcc": "Devices that sign in to your T3 Connect account wait until someone already connected here approves them.",
+  "24cb12984b89efcc": "Thiết bị đăng nhập tài khoản Connect phải chờ người đã kết nối tại đây phê duyệt.",
   "830c0d59f168e295": "Mesh your devices together. Publish this environment and connect the rest, all in one place.",
   "caaf2ca5395728f5": "Don't show this again",
   "fb4516dffeebe159": "Xong",
@@ -21725,7 +21725,7 @@
       "name"
     ]
   ],
-  "933754876d6ccd32": "Stop",
+  "933754876d6ccd32": "Dừng",
   "b7fc3c8b11777d62": [
     "Open ",
     [
@@ -22347,11 +22347,11 @@
   "723d88a5fa7e2fdd": "No matching files.",
   "4f35510f82831e79": "File explorer",
   "6e121d73fc197357": "Resize file explorer",
-  "d4f11bddd5433567": "File password",
+  "d4f11bddd5433567": "Mật khẩu tệp",
   "51cbb1c3dc221ce0": "Unlock",
   "8251def45cd3f5ad": "Open in panel",
   "d3712f31ab236465": "This file is unavailable.",
-  "7cf00bd57f039338": "File",
+  "7cf00bd57f039338": "Tệp",
   "4e60689cde19adc6": [
     [
       "count",
@@ -24037,7 +24037,7 @@
   "78c2fb198de6b9b1": "Navigation",
   "7a48cfcf7874524b": "Quay lại",
   "be1e716fc1201e27": "Forward",
-  "e1bb8dd93a8c2c91": "Stop",
+  "e1bb8dd93a8c2c91": "Dừng",
   "7c20e6c6352ddf03": "Search or enter URL",
   "c9fc09daec3f3771": "Cancel annotation",
   "555e4395693d7abe": "Annotate preview",
@@ -27165,7 +27165,7 @@
   "d76b0cdb99764c73": "Importing",
   "d732f806391636c1": "Import",
   "fb985d2dcf1206af": "Deleting",
-  "c6ab5df45811c818": "Delete",
+  "c6ab5df45811c818": "Xóa",
   "d39f4427827563b3": "Load more",
   "cf976c825778a4fd": "List providers",
   "4e039697e2ab9f67": "Project for ACP providers",
@@ -27488,7 +27488,7 @@
     ]
   ],
   "ac6cda4a07280973": "Failed to unarchive thread",
-  "d63271c7d563fbea": "Delete",
+  "d63271c7d563fbea": "Xóa",
   "a71dbfe78544267d": [
     "Delete ",
     [
@@ -28152,7 +28152,7 @@
     " to use OpenRouter dictation."
   ],
   "d7acad5dde4c1d1b": "Checking for an API key…",
-  "8257030da7a4ad4e": "Model",
+  "8257030da7a4ad4e": "Mô hình",
   "e3202f9db28aaf1c": [
     "Ask an administrator on ",
     {
@@ -28802,7 +28802,7 @@
     " not available"
   ],
   "66d57dda38bd60f6": "Not set up on this machine.",
-  "f5b66c481aa3e4df": "Edit",
+  "f5b66c481aa3e4df": "Sửa",
   "3b20ef0670ae4b0b": "Machine over SSH",
   "121ccffacb6b8c6d": "Expo Simulators",
   "45dd2a4d6316cdbe": "Simlock pool",
@@ -29229,11 +29229,11 @@
       {
         "one": [
           0,
-          " machine"
+          " máy"
         ],
         "other": [
           0,
-          " machines"
+          " máy"
         ]
       }
     ]
@@ -29251,7 +29251,7 @@
       }
     ]
   ],
-  "c75066b2c89ad52a": "Collapse these machines",
+  "c75066b2c89ad52a": "Thu gọn các máy này",
   "c739cd986a3705a2": [
     "Show the first ",
     [
@@ -29328,16 +29328,16 @@
       {
         "one": [
           0,
-          " machine needs a pairing code"
+          " máy cần mã ghép đôi"
         ],
         "other": [
           0,
-          " machines each need a pairing code"
+          " máy đều cần mã ghép đôi"
         ]
       }
     ]
   ],
-  "d7e8ecca12b8195f": "Linked machines",
+  "d7e8ecca12b8195f": "Các máy đã liên kết",
   "211599bb644d7351": [
     "Link from ",
     [
@@ -29510,11 +29510,11 @@
       {
         "one": [
           0,
-          " machine"
+          " máy"
         ],
         "other": [
           0,
-          " machines"
+          " máy"
         ]
       }
     ],
@@ -29523,14 +29523,14 @@
       "links",
       "plural",
       {
-        "=0": "no links",
+        "=0": "không có liên kết",
         "one": [
           0,
-          " link"
+          " liên kết"
         ],
         "other": [
           0,
-          " links"
+          " liên kết"
         ]
       }
     ]
@@ -29576,7 +29576,7 @@
   "fce3c612dd8fcf83": "No links",
   "cf9b02151c1da7f2": "Collapse",
   "32579446d2d58b56": "Show on map",
-  "5bd3710d01a7adb0": "Filter these machines by name",
+  "5bd3710d01a7adb0": "Lọc máy theo tên",
   "e8d82adfda357fd2": "Filter by name",
   "636887a1984f3fcf": [
     [
@@ -30333,8 +30333,8 @@
   "8e3378b526d615f4": "Link several…",
   "b550d04490078bda": "Agents here can then launch, message and wait on threads on each machine you pick. Each appears under Authorized clients in that machine's Sharing & access, where it can be revoked.",
   "e1c2c3bd84d7bcd7": "This app is not connected to any of the machines you picked.",
-  "c2553b323479499a": "This app knows no other machines. Add them under Environments first.",
-  "18b1d4d42b945b34": "Machines",
+  "c2553b323479499a": "Ứng dụng chưa biết máy nào khác. Thêm máy trong mục Môi trường trước.",
+  "18b1d4d42b945b34": "Máy tính",
   "03860d65c4052ab5": "Checking which machines are already linked…",
   "6ae265d3fb660da8": "Could not load linked environments",
   "0b6c86f601844b68": "No linked environments",
@@ -30606,7 +30606,7 @@
   "4da9ab93c5161448": "Pause recording",
   "69ec1271f1d3fabd": "Play recording",
   "ff2669e4562b9ec4": "Recording playback position",
-  "0be6b2546df12f66": "Stop",
+  "0be6b2546df12f66": "Dừng",
   "7dbd7e8943e8931f": "Opening microphone…",
   "efa31f38b611e912": "Could not play this recording. Try recording again.",
   "5e863511e8af63b1": "iPhone and iPad",
@@ -30618,7 +30618,7 @@
     " link"
   ],
   "cdcdc54a444a3636": "Scan with your phone camera.",
-  "b98758fde5f1896b": "System alerts when a thread finishes, fails, or needs input or approval. Applies to this device while T3 Code is open.",
+  "b98758fde5f1896b": "Thông báo hệ thống khi cuộc trò chuyện hoàn tất, gặp lỗi hoặc cần bạn nhập thông tin hay phê duyệt. Áp dụng cho thiết bị này khi ứng dụng đang mở.",
   "8f3543ce0f2efc8f": "Notifications need a supported browser over HTTPS, or the desktop app. Sound only is still available.",
   "ef17f1556922239b": "Notifications are unavailable in this browser. Sound only is still available.",
   "9ee6f063bf6f5ed6": "Allow notifications in your browser or system settings, then choose this option again. Sound only is still available.",
@@ -30719,7 +30719,7 @@
     " is unavailable."
   ],
   "97c143e17621f8a1": "Default model not saved",
-  "c64ab020a8d1c210": "Model",
+  "c64ab020a8d1c210": "Mô hình",
   "3ff3dc70aa94787d": "Model for new threads in this project.",
   "d7aedaf2fd73c419": "Default model for new threads, selected automatically. Projects can override it.",
   "da6b32170d640ab8": "Default model for new threads. Projects can override it.",
@@ -31016,7 +31016,7 @@
   "d8845dd7a67b22d2": "Not connected.",
   "2ff57f87e8109ebd": "Provider sign-in failed. Try again.",
   "445d87468187ff0e": "This sign-in link is not a web address, so it was not opened.",
-  "fc4d22d805be5987": "Account",
+  "fc4d22d805be5987": "Tài khoản",
   "17d92bc7d0d96b75": "Switch account",
   "50528e41401a698f": "Sign-in method",
   "21ed11c81a6d836a": "Copy sign-in link",
@@ -31335,7 +31335,7 @@
   "edc61db5a86061b3": "Auto-compact after",
   "7fd508716da071e1": "Compact idle threads",
   "a1ec7bc698dcd42b": "Server URL",
-  "2f6d5cdc3188d0ea": "Server password",
+  "2f6d5cdc3188d0ea": "Mật khẩu máy chủ",
   "68ef4fc97532f710": "Access token",
   "37dee2b03e62bf76": "HTTP access token",
   "2d451f6a5f3aa80f": "Atlassian account email",
@@ -32578,7 +32578,7 @@
     }
   ],
   "f2a687289f3b3c81": "Deliveries",
-  "fdf273ca647a967f": "Delete",
+  "fdf273ca647a967f": "Xóa",
   "bb8f728be563f991": [
     "Deliveries · ",
     {
@@ -32640,7 +32640,7 @@
     },
     " can read values from it by name. Values are read with the op CLI on that server when a provider starts."
   ],
-  "daf8daec701f0863": "Account",
+  "daf8daec701f0863": "Tài khoản",
   "c3d6c8494c7d4b8f": "The account shorthand, sign-in address without https://, or ID that op account list shows.",
   "455cb08bf8dff9c6": "Value",
   "d80eb0fbe8db13df": [
@@ -32855,7 +32855,7 @@
   "23af08cd040b3075": "Show finished paragraphs",
   "5d029724f9064b65": "Text appears once the agent finishes its turn.",
   "bb3c7c70d30c7891": "Each paragraph or code block appears as soon as it is complete.",
-  "83690272e2be1308": "Last user message",
+  "83690272e2be1308": "Tin nhắn người dùng gần nhất",
   "a5c1aee697204304": "Created at",
   "a0d235e2e38f9a13": "Manual",
   "cf75eca753221a56": "12-hour",
@@ -32926,7 +32926,7 @@
   "f6e315143348a1ff": "Switches this app and every connected machine whose database the target release supports.",
   "22ebda96e6e5d30b": "Update track",
   "8e331bd08e2e005e": "Switches the hosted app release channel.",
-  "36c7621ada1896ee": "Navigation entries",
+  "36c7621ada1896ee": "Mục điều hướng",
   "660d62a2c17be79f": "Theme",
   "0acdabe0cc54abe7": "Follow system",
   "a0e2f0f6d62630a3": "Theme mix",
@@ -32934,11 +32934,11 @@
   "8093a166374c3111": "Panel animations",
   "4289aa2fe13992f5": "Ngôn ngữ",
   "3ac964c639e5b2de": "Định dạng giờ",
-  "652e3e4292197762": "Only when a thread needs you",
-  "6a994710fa6038b8": "In-app notifications",
-  "34e6a30e96e3a25c": "Project Grouping",
-  "c1ad7ceaf68ebad5": "Project order",
-  "557a6e22489fb58d": "Working section",
+  "652e3e4292197762": "Chỉ khi cuộc trò chuyện cần bạn",
+  "6a994710fa6038b8": "Thông báo trong ứng dụng",
+  "34e6a30e96e3a25c": "Nhóm dự án",
+  "c1ad7ceaf68ebad5": "Thứ tự dự án",
+  "557a6e22489fb58d": "Mục đang làm việc",
   "2cbe9321e5d8acd4": "Auto-settle inactive threads",
   "388f38e8ab00ab3f": "Keep threads with a PR",
   "b30df6c651944a20": "Auto-settle merged threads",
@@ -32970,10 +32970,10 @@
   "7977c8bfe083b169": "New worktrees start from remote",
   "31024bdb03ce8c2e": "Add project base directory",
   "0515115a707117e7": "Clone into host folders",
-  "40bd3f35b245e2d4": "Unpin confirmation",
-  "266a7726c03920f2": "Archive confirmation",
-  "ce96b983f10b7034": "Terminal close confirmation",
-  "e339939e626a458a": "Delete confirmation",
+  "40bd3f35b245e2d4": "Xác nhận bỏ ghim",
+  "266a7726c03920f2": "Xác nhận lưu trữ",
+  "ce96b983f10b7034": "Xác nhận đóng terminal",
+  "e339939e626a458a": "Xác nhận xóa",
   "37332cedde655a07": "Quit shortcut",
   "80689a0dc7d82e6c": "Thread title instructions",
   "3536e53c8aeccfaa": "Restore default settings?",
@@ -32987,25 +32987,25 @@
   "ca14743711c0ef6a": "Couldn’t restore theme settings",
   "6fe6f36c8f891637": "Days of inactivity before auto-settle",
   "6274c9c302ffafc6": "Thanh bên",
-  "d3fcfd3978110b84": "Reset project grouping to default",
-  "dc07aa37cbf0c321": "Project grouping",
-  "2d56fec612cd7754": "Reset project order to default",
-  "a5169b903d6a9126": "Reset working section to default",
-  "3ab816eed991790d": "Confirmations",
-  "4eb6ec087020ac5a": "Reset unpin confirmation to default",
-  "9bbc5272ef9e9c14": "Confirm thread unpinning",
-  "3814b232dbd559e3": "Reset archive confirmation to default",
-  "20d38004ec3b981e": "Confirm thread archiving",
-  "1ab7dd271817a331": "Reset delete confirmation to default",
-  "70b4bb9938ab89c9": "Confirm thread deletion",
-  "86dc9a1220ae0f5a": "Reset terminal close confirmation to default",
-  "b9f28d29b2d048d5": "Confirm terminal closing",
+  "d3fcfd3978110b84": "Đặt lại nhóm dự án",
+  "dc07aa37cbf0c321": "Nhóm dự án",
+  "2d56fec612cd7754": "Đặt lại thứ tự dự án",
+  "a5169b903d6a9126": "Đặt lại mục đang làm việc",
+  "3ab816eed991790d": "Xác nhận",
+  "4eb6ec087020ac5a": "Đặt lại xác nhận bỏ ghim",
+  "9bbc5272ef9e9c14": "Xác nhận bỏ ghim cuộc trò chuyện",
+  "3814b232dbd559e3": "Đặt lại xác nhận lưu trữ",
+  "20d38004ec3b981e": "Xác nhận lưu trữ cuộc trò chuyện",
+  "1ab7dd271817a331": "Đặt lại xác nhận xóa",
+  "70b4bb9938ab89c9": "Xác nhận xóa cuộc trò chuyện",
+  "86dc9a1220ae0f5a": "Đặt lại xác nhận đóng terminal",
+  "b9f28d29b2d048d5": "Xác nhận đóng terminal",
   "d270fb0473096c24": "Reset quit shortcut behavior to default",
   "3d5b9f9cfd475dd8": "Quit shortcut behavior",
   "5800d26cbadde60a": "Hiển thị",
-  "62510e88066336b3": "Reset language to default",
+  "62510e88066336b3": "Đặt lại ngôn ngữ mặc định",
   "3f671ca6449aa067": "Reset time format to default",
-  "f2450e56e5c042ec": "Timestamp format",
+  "f2450e56e5c042ec": "Định dạng thời gian",
   "63d8ab81051a8bf2": "Quyền riêng tư và dữ liệu sử dụng",
   "76fe26bbd888a7eb": [
     [
@@ -33155,18 +33155,18 @@
   "7c0512387c3a42ea": "Stable",
   "3476687eaa175b32": "Nightly",
   "0dde92a0e2d0258a": "Latest",
-  "80a5a5cada75eaa6": "Approvals, questions and failures. Finished turns stay quiet.",
-  "cbf6a6bbc17e75e1": "Show a toast when another thread finishes, fails, or needs input or approval while this app has focus.",
-  "83ca942c7163904f": "Combine matching repositories across environments.",
-  "609da998ca13521e": "Order of projects in the sidebar project picker and command palette.",
-  "b4c541137a76b351": "Fold working and monitoring threads into a Working section. They return to the top of the inbox when they need you. The boring sidebar in Labs has no Working section.",
-  "e815f49e5abedcfd": "Ask before unpinning a thread from the pinned section.",
-  "41210f99adeeba78": "Require a second click on the inline archive action before a thread is archived.",
-  "84f3d2cefc8d2a74": "Ask before deleting a thread and its chat history.",
-  "ca169211b232a6c4": "Ask before closing terminals and stopping their running processes.",
+  "80a5a5cada75eaa6": "Phê duyệt, câu hỏi và lỗi. Các lượt đã hoàn tất không thông báo.",
+  "cbf6a6bbc17e75e1": "Hiện thông báo khi cuộc trò chuyện khác hoàn tất, lỗi hoặc cần bạn nhập thông tin hay phê duyệt lúc ứng dụng đang được sử dụng.",
+  "83ca942c7163904f": "Nhóm các kho mã nguồn trùng nhau giữa các môi trường.",
+  "609da998ca13521e": "Thứ tự dự án trong thanh bên và bảng lệnh.",
+  "b4c541137a76b351": "Gộp cuộc trò chuyện đang làm hoặc theo dõi vào mục Đang làm việc. Khi cần bạn, chúng trở lại đầu hộp thư. Thanh bên đơn giản trong Thử nghiệm không có mục này.",
+  "e815f49e5abedcfd": "Hỏi trước khi bỏ ghim một cuộc trò chuyện.",
+  "41210f99adeeba78": "Yêu cầu bấm lần thứ hai trước khi lưu trữ cuộc trò chuyện.",
+  "84f3d2cefc8d2a74": "Hỏi trước khi xóa cuộc trò chuyện và lịch sử.",
+  "ca169211b232a6c4": "Hỏi trước khi đóng terminal và dừng các tiến trình đang chạy.",
   "3fc130f1e8170073": "Hold mode also quits on two quick presses.",
   "72c7fda6ae301e6d": "Mặc định hệ thống theo ngôn ngữ trình duyệt hoặc hệ điều hành.",
-  "b9ebecdb8db71466": "System default follows your browser or OS clock preference.",
+  "b9ebecdb8db71466": "Mặc định theo thiết lập đồng hồ của trình duyệt hoặc hệ điều hành.",
   "62f8a7774dc1ffb7": "Queue",
   "c711b55bc1500f08": "Steer",
   "e79128045796685d": "Side panel",
@@ -33358,19 +33358,19 @@
   "9576ed9e37ba8a78": "Clear settings search",
   "df39fd80b3b9e7e7": "Settings search results",
   "be82bbfef472ab44": "No settings found",
-  "6dc60d2bf74253b3": "Show all navigation entries",
+  "6dc60d2bf74253b3": "Hiện tất cả mục điều hướng",
   "4ffc7bec32e0b867": [
-    "Navigation entries: ",
+    "Mục điều hướng: ",
     [
       "enabled"
     ],
-    " of ",
+    " trên ",
     [
       "total"
     ],
-    " on"
+    " đang bật"
   ],
-  "e164e8883d084536": "Choose which links appear in the sidebar. Settings always stays visible. Saved on this device.",
+  "e164e8883d084536": "Chọn liên kết hiện trong thanh bên. Cài đặt luôn hiển thị. Lưu trên thiết bị này.",
   "7d79f3ae32610465": [
     {
       "i": 1,
@@ -38402,7 +38402,7 @@
     },
     ":"
   ],
-  "d94eb9ab3201b641": "Delete",
+  "d94eb9ab3201b641": "Xóa",
   "84c900d1ae72adc6": "Lưu",
   "5912d817be03247a": "The file changed on disk while you were editing. Saving replaces that change.",
   "0b1e6f5608826387": "Load the file and drop my changes",
@@ -38723,7 +38723,7 @@
   "381cb077d77f652c": "Cancelled",
   "44d2da5f43eb82da": "Back to the list of runs",
   "653d4c0672c71cf7": "Cancel run",
-  "d7d74ac6a9f96f6a": "Stop",
+  "d7d74ac6a9f96f6a": "Dừng",
   "3ef72248aecef948": [
     "took ",
     [
@@ -39002,7 +39002,7 @@
   "376bf97e90a3413a": "could not be read",
   "c91c0d0d26e881d1": "Not enough prompts.",
   "e1b3ecf86793b1be": "Your year in T3 Code.",
-  "c404674ac931b4cd": "Connecting…",
+  "c404674ac931b4cd": "Đang kết nối…",
   "1787dd2b8d4ac56f": "Connect devices",
   "7a3993309ef1ada6": "Connect all",
   "b1300aafd1f80e70": "Start anyway",
@@ -40959,7 +40959,7 @@
   "16686b85fec51704": "System voices",
   "dae732e30148d98c": "Tắt",
   "d5d3f2346f187a20": "Manage read-aloud key",
-  "b4ce3aedbbaf7da7": "Model",
+  "b4ce3aedbbaf7da7": "Mô hình",
   "22ad648f364e866c": [
     "The ",
     [
@@ -41007,7 +41007,7 @@
   "6793112a0a873441": "Manage key",
   "172bd168010e1783": "No speech model matches.",
   "15cf1e5f6faf65ee": "No voice matches.",
-  "466fedece1f482ae": "Model",
+  "466fedece1f482ae": "Mô hình",
   "b04d07a7e53f477b": "The OpenRouter model that transcribes your dictation.",
   "e7099a2abf7a2773": "tts text to speech speak read aloud Grok OpenRouter ElevenLabs voice playback",
   "9cbfb8fc9be6b579": [
@@ -41065,8 +41065,8 @@
   "1108860eb12b1a2c": "Open subagents, pull requests, and changes panels proactively",
   "5343a6d5a58c9fee": "Open active subagents and linked pull requests first. Otherwise, open Changes for edits to at least 3 files or 50 lines.",
   "03f05e395eb0ecad": "proactive automatically open subagents agents diff pull request pr right panel agent completion",
-  "c3a48b9bbe9004ae": "Show usage consumed",
-  "3c6389b97a0c96f7": "Fill usage limit bars from 0% to 100% used instead of draining the remaining allowance.",
+  "c3a48b9bbe9004ae": "Hiển thị mức đã sử dụng",
+  "3c6389b97a0c96f7": "Thanh giới hạn tăng từ 0% đến 100% đã dùng, thay vì giảm theo hạn mức còn lại.",
   "c63e9a5eafa16acb": "usage limits bars direction used remaining quota percent",
   "8df7cab528d61531": "used",
   "e0baa87d79ec7ed5": [
@@ -41394,7 +41394,7 @@
   "69d1141bccec3edb": "Edit group",
   "59ca3b2b117d0f54": "Work",
   "afbbef0baf3004c3": "Code",
-  "24d6ed67b6dcbe09": "Files",
+  "24d6ed67b6dcbe09": "Tệp",
   "a3a314ba1c5a1eb1": "Status",
   "ef680014dbe0b225": "Objects",
   "09836b4f20f745f2": "Places",
