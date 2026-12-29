@@ -14,6 +14,7 @@ const LANGUAGE_NAMES: Readonly<
   "pt-BR": { native: "Português (Brasil)", english: "Portuguese (Brazil)" },
   ru: { native: "Русский", english: "Russian" },
   sv: { native: "Svenska", english: "Swedish" },
+  vi: { native: "Tiếng Việt", english: "Vietnamese" },
   zh: { native: "中文（简体）", english: "Chinese (Simplified)" },
 };
 
