@@ -77,3 +77,14 @@ describe("hasCloudPublicConfig", () => {
     });
   });
 });
+
+describe("BDSG beta telemetry boundary", () => {
+  it("never adopts external relay tracing settings in the beta", () => {
+    vi.stubEnv("VITE_RELAY_OTLP_TRACES_URL", "https://traces.example.invalid");
+    vi.stubEnv("VITE_RELAY_OTLP_TRACES_DATASET", "synthetic");
+    vi.stubEnv("VITE_RELAY_OTLP_TRACES_TOKEN", "synthetic-not-a-secret");
+    expect(resolveCloudPublicConfig().relayTracing).toEqual({
+      tracesUrl: null, tracesDataset: null, tracesToken: null,
+    });
+  });
+});

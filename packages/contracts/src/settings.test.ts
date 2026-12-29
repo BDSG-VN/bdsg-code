@@ -403,3 +403,12 @@ it.each(["chatgpt", "openai"])(
     expect(settings.speechCorrectionWord).toBe("correct");
   },
 );
+
+describe("BDSG fork defaults", () => {
+  it("starts in Vietnamese with telemetry disabled", () => {
+    expect(decodeClientSettings({})).toMatchObject({ language: "vi", telemetryTier: "off" });
+  });
+  it("preserves an explicit alternative language and consent choice", () => {
+    expect(decodeClientSettings({ language: "en", telemetryTier: "minimal" })).toMatchObject({ language: "en", telemetryTier: "minimal" });
+  });
+});

@@ -274,7 +274,7 @@
     " on the server."
   ],
   "178bd873eaeb52d1": "On",
-  "bb037186150844ec": "Off",
+  "bb037186150844ec": "Tắt",
   "a279312cbf1d834e": "Đang chờ trong cuộc trò chuyện gốc",
   "ba8d5d38bac36bdf": "Sent",
   "d9fb5f81e4193e31": "Not sent",
@@ -698,7 +698,7 @@
   ],
   "b6bcd5a674924f68": "Pull requests",
   "b1b6544a2908aef6": "Issues",
-  "883cb1fd1467ce6f": "Usage",
+  "883cb1fd1467ce6f": "Mức sử dụng",
   "a08fa7fae2c83e8c": "Codex with your ChatGPT subscription",
   "a1dd2ca7b02c0f85": "ACP Registry",
   "281495af8cfb8c0b": "Search agents that speak the Agent Client Protocol",
@@ -6332,7 +6332,7 @@
     " is not an SSH connection."
   ],
   "05d5d32d5a866e9e": "Tailscale HTTPS",
-  "ef14eca641b5417e": "Remote link",
+  "ef14eca641b5417e": "Liên kết từ xa",
   "8e52844c1ee827e5": [
     [
       "host"
@@ -7541,9 +7541,9 @@
       }
     ]
   ],
-  "dcc0fd24f848fc86": "Off",
-  "990b6a78dc878559": "Minimal",
-  "d4c47b2921ebb786": "Full",
+  "dcc0fd24f848fc86": "Tắt",
+  "990b6a78dc878559": "Tối thiểu",
+  "d4c47b2921ebb786": "Đầy đủ",
   "928306326d4ebe04": "Sends no usage data, error reports or diagnostics.",
   "e2975947d89f00fb": "Sends basic usage data, such as the providers and models you use.",
   "22f223ff60f70712": "Also sends error reports, performance data and custom model names.",
@@ -7826,7 +7826,7 @@
   ],
   "4f6f8b15315d1da7": "Đã xảy ra lỗi.",
   "24d9cbd49d4a3685": "The connection dropped before this finished.",
-  "99176868269d7231": "More",
+  "99176868269d7231": "Thêm",
   "768276567a03861e": "Settle",
   "9d8419ae066f8832": "Reorder",
   "a0e3354bdf2fe7d5": "Pin",
@@ -11255,7 +11255,7 @@
   "4650289399883fd1": "Pink",
   "24ad1d8afab5ea75": "Rose",
   "7a50043b4414337b": "Computer",
-  "196f10d90dcf0729": "Tools",
+  "196f10d90dcf0729": "Công cụ",
   "ae6274867c074936": "Rocket",
   "1fd36ece520b22eb": "Robot",
   "99af51cdba24e7a6": "Sparkles",
@@ -11516,7 +11516,7 @@
     ],
     "\"."
   ],
-  "353b3edce762f5cc": "Off",
+  "353b3edce762f5cc": "Tắt",
   "6218c3fb8624cbcd": "Notifications only",
   "763ad513af5fa9d2": "Sound only",
   "9dd3469b2a5a9163": "Notifications with sound",
@@ -12272,7 +12272,7 @@
   "1d71de619ed453a1": "Preparing worktree",
   "14e47f82040ceff1": "Clipboard API is unavailable while copying command.",
   "fe23c9028563a843": "Failed to copy command to the clipboard.",
-  "53aa3165c34a2082": "Copy command",
+  "53aa3165c34a2082": "Sao chép lệnh",
   "d35e15e79ab8b8eb": "Untitled thread",
   "0c4dbea074aef39c": "Linked thread",
   "8000324897b0612e": "Archived thread",
@@ -12361,7 +12361,7 @@
   "9f8126ae246984b2": "Agent session will restart",
   "d9bbb9ad8b910a4f": "Your next message restarts the agent. This conversation is kept.",
   "8253bf01dd74b3f5": "Go to file",
-  "a98430e73239726f": "Add project",
+  "a98430e73239726f": "Thêm dự án",
   "5e80a98bcdfca4b7": "Open WSL folder",
   "62b66356b58cb841": "Open pull requests",
   "6e63446be265174c": "Open issues",
@@ -13433,7 +13433,7 @@
   "1077226a93f293de": "Add a project to start your first thread.",
   "816f1f01719edfb5": "Add a project, or start without one.",
   "c5b11890aa7f406f": "What should we work on?",
-  "01059eb93804de5a": "Add project",
+  "01059eb93804de5a": "Thêm dự án",
   "dd2ac2de2ccbf08b": "Start without a project",
   "b811b5f23bd8c714": [
     "Permissions have changed for ",
@@ -13974,7 +13974,7 @@
   "a431afada3e32d25": "Available after the first message.",
   "e16e8202786b7d0a": "Unmute tab",
   "b9a80f392159f169": "Mute tab",
-  "4aade0e144617518": "Browser",
+  "4aade0e144617518": "Trình duyệt",
   "e656320ba55dca04": "Terminal",
   "e80ac53c256085a3": "Files",
   "40fbe6a49d8e0c2b": "Diff",
@@ -14441,7 +14441,7 @@
   "3fa8f2db539948b2": "Loading",
   "b655b62eded46c1a": "Could not load older threads. Retry",
   "08ff4b5e32bc46b8": "No matching projects.",
-  "6392f9e0f61ae70c": "No projects yet",
+  "6392f9e0f61ae70c": "Chưa có dự án",
   "19df05d390e2c3ae": "Show all projects",
   "2c9a9539e606d4fd": "No threads in the selected environments",
   "84fa7d3765db7e84": "Chưa có cuộc trò chuyện",
@@ -16564,7 +16564,7 @@
   "7a679c7892b828b7": "Failed to copy error-report to the clipboard.",
   "207c38a9d85f6d9a": "An unexpected router error occurred.",
   "8e4277cf7192b12d": "Something went wrong.",
-  "8aaa4a65ac8ecb40": "Copy error",
+  "8aaa4a65ac8ecb40": "Sao chép lỗi",
   "f08afb1daf7281d0": "Page not found",
   "7cc75baa727b5891": [
     "This link doesn't point to a page in ",
@@ -16608,8 +16608,8 @@
     ],
     " is not available for the selected target. Choose its owning scope to continue."
   ],
-  "5ac1024352ce36a5": "Settings content",
-  "dc06ede61ff5d1cc": "Restore device defaults",
+  "5ac1024352ce36a5": "Nội dung cài đặt",
+  "dc06ede61ff5d1cc": "Khôi phục mặc định thiết bị",
   "dc82afec0b71a847": [
     "Reconnect ",
     {
@@ -17136,7 +17136,7 @@
   "014fa4b777e09303": "Waiting",
   "d3287679a6193a80": "Running",
   "2188eee8f81b0f51": "Open subagent",
-  "b90e87f4b7125237": "Details",
+  "b90e87f4b7125237": "Chi tiết",
   "d95c0ec500affcbd": "Hide",
   "a3a757da09429992": "Background work",
   "cd4d7b3556bc9fdf": "The pasted image has not finished copying. Paste again in a moment.",
@@ -17490,7 +17490,7 @@
   ],
   "32cf7644d9c2ba41": "Default",
   "ec8f64656b3d83a8": "On",
-  "5247616dc4bf5c38": "Off",
+  "5247616dc4bf5c38": "Tắt",
   "d8f19562174b57a4": "Options",
   "3fbd7249c987df12": "Effort",
   "0ed645b93e33d0b7": "Fast",
@@ -17966,9 +17966,9 @@
     ],
     " preview"
   ],
-  "d14a69aabac45068": "Zoom out",
+  "d14a69aabac45068": "Thu nhỏ",
   "f4dee37d2c7da429": "Reset zoom",
-  "ed87d2a3b152b0c5": "Zoom in",
+  "ed87d2a3b152b0c5": "Phóng to",
   "5ccfc760cd68a2d6": "Open full screen",
   "2fe2e8bfed08e676": "Page unavailable",
   "f66c9318201502e0": "Open full screen",
@@ -18026,7 +18026,7 @@
   "d2a1bf41151c3ed6": "Paste the code",
   "39b198b273068df8": "Linking…",
   "27c5912abdd81aef": "Use this link",
-  "2e0d5a4cbdfc4afd": "Link",
+  "2e0d5a4cbdfc4afd": "Liên kết",
   "a752a4c8a0a665c4": "Máy",
   "a5d211c810f56b07": "Decline",
   "481373fbd4042755": "Only a session that manages access here can answer this.",
@@ -18140,7 +18140,7 @@
   "7e1af7e45a4afe12": "Copy code",
   "66b65f235fdd01aa": "Code block actions",
   "c68470373c7ae380": "Run in terminal",
-  "f8c4463601e2eb2e": "Details",
+  "f8c4463601e2eb2e": "Chi tiết",
   "5a3d31f639231275": "Full path",
   "a8d56811af708de0": "Copy relative path",
   "273bbf3c4e0ccbe3": "Relative path",
@@ -18410,7 +18410,7 @@
   ],
   "23272f8283b03525": "Search models...",
   "7c8d8879807f87f4": "Show less",
-  "31339673e5f0d894": "Show more",
+  "31339673e5f0d894": "Xem thêm",
   "15d6b137becbec62": "Unavailable",
   "0b22b1c734847fe6": [
     [
@@ -18487,7 +18487,7 @@
     ],
     ": Not ready."
   ],
-  "c77fb2068a5a56ec": "Providers",
+  "c77fb2068a5a56ec": "Nhà cung cấp",
   "3b205a1c17c06fbd": "Favorites",
   "d567966a45ff32be": "Subagent work",
   "4740c38b2edd194d": "Read only. These subagents cannot take messages.",
@@ -20255,7 +20255,7 @@
   "0492d000917ad57f": "Your prompt contains \"ultrathink\" in the text. Remove it to change this option.",
   "866b2e7be2433828": "Default",
   "da531a1ea0b7b967": "On",
-  "36411ef98a3f56a6": "Off",
+  "36411ef98a3f56a6": "Tắt",
   "e68e472b27c5037c": "Fast",
   "72c2bd3bc227aba3": "Normal",
   "75cdbffdefbbae3a": "Ultrafast mode on",
@@ -20435,7 +20435,7 @@
   ],
   "670c758e070f7814": "Couldn’t list microphones. The system default still works.",
   "fa38abe377bfcea4": "Saved microphone",
-  "2d305326dda2e5da": "System default",
+  "2d305326dda2e5da": "Mặc định hệ thống",
   "0dc5834118cf4447": "Set up voice input",
   "578735bb1c0efe74": "Voice input is ready",
   "f65628d38ac7f74e": [
@@ -20473,7 +20473,7 @@
   "8f66127ac7b35a99": "Includes a 1.2 MB silence detector.",
   "98ed8f506364a87f": "Loading transcription models…",
   "a4e595301b3341ed": "Microphone",
-  "81c5624fe6591187": "System default",
+  "81c5624fe6591187": "Mặc định hệ thống",
   "afe1cc07ca4f38b9": "Retry loading models",
   "877cb42d60a049ac": "Cancel download",
   "664e063ad59d3538": "Cài đặt giọng nói",
@@ -21598,7 +21598,7 @@
   "55deb73d09aefc3a": "Waiting for approval…",
   "54749e4dbf685fcb": "Reconnecting…",
   "98d972592024c01a": "Could not open the link",
-  "66c2203e8ec53f5e": "Could not add backend",
+  "66c2203e8ec53f5e": "Không thể thêm máy chủ",
   "54012076139dd46f": "Failed to add backend.",
   "aed00530c8bb0c82": [
     "Add the backend at ",
@@ -21705,7 +21705,7 @@
   "e6f93efffccbd441": "Check the host connection and network access, then retry. Your device settings are saved.",
   "c2f635b894a95b7a": "Step 1 of 2: open device",
   "6da5b0ba7637ae19": "Step 2 of 2: connect video",
-  "dd52aea15db9ef48": "Devices",
+  "dd52aea15db9ef48": "Thiết bị",
   "5416332145a621cd": "Opening device…",
   "aaab386121a03a5d": "Starting device…",
   "cce1a74db19ce7ce": "Installing device support…",
@@ -21962,7 +21962,7 @@
   "d4891938718928e2": "Calendar",
   "64e05c99a5b244fa": "Reminders",
   "737973f21881169b": "Location",
-  "09c824c2dfe2fb8c": "Notifications",
+  "09c824c2dfe2fb8c": "Thông báo",
   "c4ef799443971ddd": "Motion",
   "da8bd88d16c6e986": "Media library",
   "8e95ce5ae72c41cc": "Face ID",
@@ -21983,7 +21983,7 @@
   "9f601fccc54bd2e1": "Launch",
   "2bccae03f036416f": "Simulator",
   "48c33209546ba35a": "Emulator",
-  "6e5333e2ae0c75fd": "Appearance",
+  "6e5333e2ae0c75fd": "Giao diện",
   "f4ae9e9654a0e0dc": "Text size",
   "0b93534fb5045600": "Color filter",
   "8a180a194cd718f9": "Orientation",
@@ -22004,7 +22004,7 @@
   "90487122b9954f87": "Location preset",
   "6bb2c8872392ed0c": "App ID",
   "3646ab3a86dc88c4": "Permission",
-  "f2231c316818985c": "Tools",
+  "f2231c316818985c": "Công cụ",
   "30f0893e7ddf0666": "Reading device settings…",
   "a2a0374a53c10794": "Terminate",
   "85980d8ace94fa98": "Relaunch",
@@ -23473,7 +23473,7 @@
     ]
   ],
   "2fd5c6bab62300f4": "Update",
-  "c1e424b1544bf550": "Details",
+  "c1e424b1544bf550": "Chi tiết",
   "5104a3fd52b9baa2": [
     "Set up ",
     [
@@ -23734,7 +23734,7 @@
   "c3d8d2c3bec5635f": "Set up",
   "5efc72c86adec3f5": "This connection cannot control terminals.",
   "441292fac46ad155": "This connection cannot manage agents.",
-  "ee4d104c54e60bd3": "Agents",
+  "ee4d104c54e60bd3": "Trợ lý",
   "179565d65b7426ab": "Add more agents",
   "df94c015517e1027": "Set up an agent",
   "1f8486f9b5a75976": "Could not save usage access",
@@ -24066,11 +24066,11 @@
   "4c4f501553cc93e7": "Open separate preview window",
   "c9935012bc34de07": "Hide device toolbar",
   "c753ee848199bf13": "Show device toolbar",
-  "d6383e4d9c5818ca": "More",
+  "d6383e4d9c5818ca": "Thêm",
   "9a4b206f464e2a69": "Find on page",
   "ca25cfeda6c731f5": "Hard reload",
   "60596eecf48fd5ad": "Toggle DevTools",
-  "a1f05362e8741905": "Appearance",
+  "a1f05362e8741905": "Giao diện",
   "b9bc0e4256a4f6a5": "Zoom",
   "c3f240817daeb15f": [
     "Profile: ",
@@ -24315,7 +24315,7 @@
   "acd795adf745f820": "Use a pull request URL, 123, or #123.",
   "f0e72f780902f355": "Pull request URL or #42",
   "ec4bf0bce12d6b9c": "Linking...",
-  "3e42814d5a07cf27": "Link",
+  "3e42814d5a07cf27": "Liên kết",
   "2fa87a620c5db1e0": "Link pull request",
   "d623762e04508b76": [
     {
@@ -25530,7 +25530,7 @@
   "336454176dc64618": "Draft",
   "724d858915fac684": "Review",
   "0437621fc311ddec": "Checks",
-  "7ae07df831e1bf38": "Host",
+  "7ae07df831e1bf38": "Máy chủ",
   "600af0916cb5b73a": "Server",
   "3f3beaaa9958fb00": "Dự án",
   "be82c3e203203181": "Anyone",
@@ -27271,7 +27271,7 @@
   "b8202934a70c3f04": "Ghép nối thêm một môi trường với ứng dụng này.",
   "6376c778fad07067": "Nhập địa chỉ máy chủ và mã ghép nối.",
   "b9ef8b708adba03c": "Use local SSH config, agent, and tunnels for the backend.",
-  "e147ee6a5a38e6cd": "Host",
+  "e147ee6a5a38e6cd": "Máy chủ",
   "5e11277c0af743da": "Dán URL ghép nối đầy đủ tại đây để tự động điền cả hai trường.",
   "4573320c3e8ab4b7": "This machine is on your T3 Connect account. Use it as a fallback route.",
   "7a790e431eace2aa": "Add T3 Connect",
@@ -27318,7 +27318,7 @@
     " provider?"
   ],
   "df0b1926f0b24578": "Add provider",
-  "c269e209043238c5": "Show more",
+  "c269e209043238c5": "Xem thêm",
   "b52d5696e3dd83ca": "Enter manually",
   "89f5fbe6118a6737": "A registry ID, or a command on the environment",
   "27fc1a3908e0c7bd": [
@@ -27365,7 +27365,7 @@
       "provider"
     ]
   ],
-  "babcd67ab9473f54": "Details",
+  "babcd67ab9473f54": "Chi tiết",
   "912790f27bfcf28f": "Name",
   "b4f559305d53abfa": "Label",
   "f127c8501fcc93c3": "e.g. Work",
@@ -27437,7 +27437,7 @@
   "83e9890e28774019": "Version pill",
   "fa19d6dfe885a810": "Comfortable",
   "82489df317cb56f7": "Wide",
-  "238e97d628be7d44": "Full",
+  "238e97d628be7d44": "Đầy đủ",
   "3030dbd27556b44d": "Match chat",
   "6e884c1f8bd20472": "Word",
   "355a2fee28a2a337": "Bars",
@@ -28425,7 +28425,7 @@
   "51ea846864fce77a": "Could not change WSL backend",
   "960a48b69a7e401e": "Couldn't load the WSL backend state.",
   "6568a6668e0f3f9d": "WSL is unavailable, so Windows is running instead. Turn WSL off to clear this preference.",
-  "9ad490d9e3c5baa8": "Off",
+  "9ad490d9e3c5baa8": "Tắt",
   "a9af05b578d4140b": "Default distro",
   "b008411ac60dead5": "Run the selected WSL distro alongside Windows. Projects remain on their current filesystem.",
   "4b3ae2362abf9fda": "WSL backend",
@@ -28494,10 +28494,10 @@
   "4a28b56ab348075e": "Enable",
   "20c4328b8a2ecc7e": "Chưa chọn môi trường",
   "732f68fd72e6c3ad": "Connect an environment to view its settings and access.",
-  "e07af20313f28479": "This app",
-  "26562aa6a47c090c": "Show environments as",
-  "32ba54fde0d97929": "Map",
-  "b11c890761d84354": "List",
+  "e07af20313f28479": "Ứng dụng này",
+  "26562aa6a47c090c": "Hiển thị môi trường dạng",
+  "32ba54fde0d97929": "Sơ đồ",
+  "b11c890761d84354": "Danh sách",
   "493685e264877b13": "Showing access for",
   "5b2287f7b10cfa2f": "Ngoại tuyến",
   "03f150efa96ec728": "Switch to Windows",
@@ -28610,7 +28610,7 @@
     " min."
   ],
   "2b083cdcf213ce2f": "Reclaim",
-  "32441d85d8403ba4": "Copy command",
+  "32441d85d8403ba4": "Sao chép lệnh",
   "ce4546e7cc603908": [
     "Reclaim ",
     {
@@ -28759,7 +28759,7 @@
   ],
   "73dca59d0f6bef83": "failed",
   "fb297f2e39e7f83f": "Connected or already available locally on each selected environment.",
-  "cbc8c349c33c0b8b": "More",
+  "cbc8c349c33c0b8b": "Thêm",
   "53a7e2c8c19a08f3": "Xóa",
   "a111e8475a8d7c76": "Local simulators",
   "636d82a780b3cda2": "Simulators and emulators installed on each environment's own machine.",
@@ -29092,7 +29092,7 @@
     " route"
   ],
   "ead3fcfb887f845b": "Add route",
-  "cc0b642bad761dcd": "In use",
+  "cc0b642bad761dcd": "Đang sử dụng",
   "9270e2da9105b813": "Sign-in refused",
   "191fa21f1cfda1ef": "The host refused this device's sign-in. Pair this address again with Add route.",
   "219bc3612d646a01": "Remove route",
@@ -29102,9 +29102,9 @@
       "route"
     ]
   ],
-  "b6c07ff58fac32f9": "This browser",
+  "b6c07ff58fac32f9": "Trình duyệt này",
   "8d7e603e04935522": "Shift-click or Shift-drag to select several",
-  "fd4641ee78daf931": "Find a machine on the map",
+  "fd4641ee78daf931": "Tìm máy trong sơ đồ",
   "b8a547298ca974a4": "Find a machine",
   "5993714e544d48c6": "No machine by that name",
   "894004106d5efe47": [
@@ -29147,13 +29147,13 @@
       "source"
     ]
   ],
-  "e4646a16c0d24ef2": "How to use the map",
+  "e4646a16c0d24ef2": "Cách sử dụng sơ đồ",
   "e53a08b8508be90d": "Select a machine to manage it.",
   "ab83e8515a739c23": "Drag a plus onto a machine to link them.",
   "64de9ca9d84bb8cb": "A link reaches one machine and stops there.",
-  "f02ff57194cbeff4": "Fit the map to view",
-  "62b4e3182bebeb65": "How to read the lines",
-  "c64204c20545e11c": "Link",
+  "f02ff57194cbeff4": "Vừa khung nhìn",
+  "62b4e3182bebeb65": "Ý nghĩa đường nối",
+  "c64204c20545e11c": "Liên kết",
   "4d23b5f990f701dd": "Two-way",
   "5cbab5f9826a2a0b": "Link one with a code…",
   "8b13cec7d974839e": [
@@ -29162,7 +29162,7 @@
     ],
     ", selected"
   ],
-  "19dc308cff111a9d": "Map of your machines",
+  "19dc308cff111a9d": "Sơ đồ máy của bạn",
   "eecfcadd76f5b188": "Arrow keys move between machines. Enter opens a machine's details, with its routes and links. Space selects a machine for linking several at once. Tab from an environment reaches its link button. Plus and minus zoom, zero fits the map.",
   "6f65538547a7a4fb": [
     [
@@ -29317,8 +29317,8 @@
     " to another machine"
   ],
   "707b6166d96ab097": "Drop on a machine to link",
-  "d6d44db75e57322b": "In use",
-  "34592a8c83a457e2": "Standby",
+  "d6d44db75e57322b": "Đang sử dụng",
+  "34592a8c83a457e2": "Chờ",
   "ac1779e153e2402e": "Not in use",
   "40f2237f3d34185f": "Sign-in refused",
   "6cf4ef73b9286a55": [
@@ -29419,7 +29419,7 @@
       }
     ]
   ],
-  "61f6d6b3d5470ca7": "Off",
+  "61f6d6b3d5470ca7": "Tắt",
   "f72516a40690ca9b": "Loading links…",
   "d3f32dede5097df3": "Links could not be loaded",
   "f35cf967407cad8c": "Linked environments is off",
@@ -29587,7 +29587,7 @@
       "count"
     ]
   ],
-  "a8407ad2baaf4575": "Link",
+  "a8407ad2baaf4575": "Liên kết",
   "97fbdbbff412a096": [
     [
       "connected"
@@ -30139,7 +30139,7 @@
   "d3866ead082d14e5": "Add keybinding",
   "d4345c90894a3220": "Open keybindings.json",
   "e56a8d51219efaa0": "No keybindings match your search.",
-  "30744965b7824336": "Off",
+  "30744965b7824336": "Tắt",
   "67b629d0f2dcabdb": "When I ask",
   "7649181bd2173f19": "Automatic",
   "a0027242afc82925": "Agents send no feedback to the T3 team.",
@@ -30469,7 +30469,7 @@
     ],
     " manual only"
   ],
-  "cba32673d613be50": "Off",
+  "cba32673d613be50": "Tắt",
   "7cbf6648fc51999c": "Automatically balance load",
   "0437f14dc850d81d": [
     [
@@ -30622,7 +30622,7 @@
   "8f3543ce0f2efc8f": "Notifications need a supported browser over HTTPS, or the desktop app. Sound only is still available.",
   "ef17f1556922239b": "Notifications are unavailable in this browser. Sound only is still available.",
   "9ee6f063bf6f5ed6": "Allow notifications in your browser or system settings, then choose this option again. Sound only is still available.",
-  "492e983fffbd2d95": "Thread notifications",
+  "492e983fffbd2d95": "Thông báo cuộc trò chuyện",
   "6fecb28c9edcca49": [
     "The license manifest request failed with status ",
     [
@@ -30878,11 +30878,11 @@
   "93e0eb836924340b": "Choose a project icon file",
   "107ff5d9c23c6c12": "Pin",
   "d2c450be66287f70": "Pinned projects come first in project pickers.",
-  "3da73251e71a30f9": "Archive",
+  "3da73251e71a30f9": "Lưu trữ",
   "cae1a7e34f4bb4f7": "Hidden from project pickers. Threads and files are kept.",
   "ae211d5b43d0bd29": "Hides the project from project pickers. Threads and files are kept.",
   "40149cfc72f02040": "Failed to archive project",
-  "1e8868890c6605c5": "Archive",
+  "1e8868890c6605c5": "Lưu trữ",
   "49acdb7e15af8e7b": "Danger",
   "a7e28cc09bb85621": "Remove checkout",
   "728196a992e71c49": "Remove this project everywhere",
@@ -30938,7 +30938,7 @@
     },
     " sets up worktree threads with its own commands. They run on this environment's machine with your permissions, and only as approved here: a command whose text changes needs approval again."
   ],
-  "8e73b883d41d4102": "Off",
+  "8e73b883d41d4102": "Tắt",
   "f6a91589456cca50": "Approved",
   "c92657bb7f2293ff": "Needs approval",
   "f1e5c1be1ac92361": "Approve",
@@ -31120,7 +31120,7 @@
   "7362e5585220163d": "Thiết bị",
   "d4928279c839faef": "Overridden for this project. Show where this value comes from",
   "6354a335c8a432c8": "On",
-  "90fc5f40ed8b2f39": "Off",
+  "90fc5f40ed8b2f39": "Tắt",
   "5902846c59211876": "Turn this provider on to use it in new threads.",
   "34021b408b41eecb": "Reinstall needed",
   "33c02c55555d380f": "This installation is missing files it needs to start. Reinstall it to fix it.",
@@ -31546,7 +31546,7 @@
     ]
   ],
   "bb83d16f0aa72f6c": "Removing",
-  "975655e836e0d160": "Off",
+  "975655e836e0d160": "Tắt",
   "c5dc359ae97ce1e9": "Setup unavailable",
   "a7480b33edca5a5a": "Provider setup is read-only.",
   "4a5322248e3eb6a1": "Update required",
@@ -31690,7 +31690,7 @@
     " is ready."
   ],
   "47707c446d5d4f6b": "Skip for now",
-  "b745d481a18e6108": "Off",
+  "b745d481a18e6108": "Tắt",
   "66767f7dc1521327": "Read PRs",
   "37db37a785bc7fb1": "Read and act",
   "317762e783657573": [
@@ -32478,7 +32478,7 @@
   "a75a0689bcb3fae9": "Each run starts a fresh session in this thread, without earlier runs' context.",
   "1a1bbef01a4c2aaf": "Destination",
   "5c4e7c23312b0d86": "Destination thread",
-  "8b479a8cc85ec5d8": "Search threads",
+  "8b479a8cc85ec5d8": "Tìm cuộc trò chuyện",
   "93b04434101c9bf1": "Search all threads...",
   "541e21fa1e96b792": "Scheduled task is incomplete",
   "e27927a14d0cbb8a": "Add a title, prompt, project, and model.",
@@ -32754,7 +32754,7 @@
   "a0eb7688cfcce321": "Source control writer model",
   "efc2eb36edee473b": "Inherit",
   "2cceb4a0925c8b62": "On",
-  "a11352ac52199199": "Off",
+  "a11352ac52199199": "Tắt",
   "999562c318a5feab": [
     [
       "count",
@@ -32836,7 +32836,7 @@
   "fd8f43bc63f03412": "Overridden by",
   "eca8f0f5e82dca02": "Diagnostics",
   "52057c74d550af7f": "Open source licenses",
-  "473ea76fac6331f3": "Settings breadcrumb",
+  "473ea76fac6331f3": "Đường dẫn cài đặt",
   "57943d12141efe5b": "Prompt font preview",
   "854fe94fefc3a156": "Terminal font preview",
   "be28117a8a56a863": "Interface font",
@@ -32933,7 +32933,7 @@
   "7be755d463d8e89c": "Diff colors",
   "8093a166374c3111": "Panel animations",
   "4289aa2fe13992f5": "Ngôn ngữ",
-  "3ac964c639e5b2de": "Time format",
+  "3ac964c639e5b2de": "Định dạng giờ",
   "652e3e4292197762": "Only when a thread needs you",
   "6a994710fa6038b8": "In-app notifications",
   "34e6a30e96e3a25c": "Project Grouping",
@@ -32986,7 +32986,7 @@
   ],
   "ca14743711c0ef6a": "Couldn’t restore theme settings",
   "6fe6f36c8f891637": "Days of inactivity before auto-settle",
-  "6274c9c302ffafc6": "Sidebar",
+  "6274c9c302ffafc6": "Thanh bên",
   "d3fcfd3978110b84": "Reset project grouping to default",
   "dc07aa37cbf0c321": "Project grouping",
   "2d56fec612cd7754": "Reset project order to default",
@@ -33002,11 +33002,11 @@
   "b9f28d29b2d048d5": "Confirm terminal closing",
   "d270fb0473096c24": "Reset quit shortcut behavior to default",
   "3d5b9f9cfd475dd8": "Quit shortcut behavior",
-  "5800d26cbadde60a": "Display",
+  "5800d26cbadde60a": "Hiển thị",
   "62510e88066336b3": "Reset language to default",
   "3f671ca6449aa067": "Reset time format to default",
   "f2450e56e5c042ec": "Timestamp format",
-  "63d8ab81051a8bf2": "Privacy & telemetry",
+  "63d8ab81051a8bf2": "Quyền riêng tư và dữ liệu sử dụng",
   "76fe26bbd888a7eb": [
     [
       "modifierLabel"
@@ -33165,7 +33165,7 @@
   "84f3d2cefc8d2a74": "Ask before deleting a thread and its chat history.",
   "ca169211b232a6c4": "Ask before closing terminals and stopping their running processes.",
   "3fc130f1e8170073": "Hold mode also quits on two quick presses.",
-  "72c7fda6ae301e6d": "System default follows your browser or OS language.",
+  "72c7fda6ae301e6d": "Mặc định hệ thống theo ngôn ngữ trình duyệt hoặc hệ điều hành.",
   "b9ebecdb8db71466": "System default follows your browser or OS clock preference.",
   "62f8a7774dc1ffb7": "Queue",
   "c711b55bc1500f08": "Steer",
@@ -33352,9 +33352,9 @@
     }
   ],
   "a8c2b705bbb43a80": "No matches found.",
-  "9918143fb25b59c9": "Settings sections",
+  "9918143fb25b59c9": "Các mục cài đặt",
   "37f93cf8a394f529": "Tìm kiếm",
-  "776b57ff6b80a04d": "Search settings",
+  "776b57ff6b80a04d": "Tìm trong cài đặt",
   "9576ed9e37ba8a78": "Clear settings search",
   "df39fd80b3b9e7e7": "Settings search results",
   "be82bbfef472ab44": "No settings found",
@@ -33570,7 +33570,7 @@
   "922ad738dc8c3f75": "Capture a window and attach it to your current draft.",
   "a700aee698431fae": "This desktop only provides a screenshot.",
   "073ad21690501dcf": "Update the desktop app to use snapshots.",
-  "a66251fe1217fca8": "Off",
+  "a66251fe1217fca8": "Tắt",
   "bd86ca9c6da8c359": "Whoosh (Default)",
   "c8708b67ca7185a9": "Click",
   "ab2c396c007c6218": "Couldn't open shortcut permissions",
@@ -34254,7 +34254,7 @@
       "label"
     ]
   ],
-  "643ce90b70e3e880": "Worktrees",
+  "643ce90b70e3e880": "Cây làm việc",
   "6b24800eb19dce6d": "Rotated logs",
   "d2ec244eb75fd586": "Browser artifacts",
   "a799e6d770a336e4": [
@@ -34432,7 +34432,7 @@
   "92331a279d905231": "Logs endpoint",
   "a6fb4a7a5e002875": "Set by environment",
   "f0381bc9a7b934d9": "Set by desktop",
-  "af08214326726066": "Off",
+  "af08214326726066": "Tắt",
   "c27287920a7628e6": [
     "Connected · ",
     [
@@ -34527,9 +34527,9 @@
       "level"
     ]
   ],
-  "2521a9e6a981eb30": "Telemetry level",
+  "2521a9e6a981eb30": "Mức dữ liệu sử dụng",
   "5fbc215fa4304404": "Also send more from",
-  "22b99825e8a1eb24": "Learn more",
+  "22b99825e8a1eb24": "Tìm hiểu thêm",
   "16d979b18d797ea4": "Apply everywhere",
   "97585565390197f6": "Discard",
   "9d751177d2dfe094": "Kết nối",
@@ -35534,7 +35534,7 @@
   "2a942f0bc16dcc63": "HTTP quota source",
   "29a6a6d521123af2": "CLIProxyAPI hub",
   "a7176246592abe76": "View only",
-  "12be08143e973c23": "Off",
+  "12be08143e973c23": "Tắt",
   "e057f123111a678b": [
     [
       "count",
@@ -35960,8 +35960,8 @@
   "a2095e1dd5ceb0a2": "Max",
   "21c4783f565470ea": "Fast Mode",
   "6c454ad3dfb0f8f3": "Thinking",
-  "3b240ec4e6df5717": "Off",
-  "a520461deea14bce": "Minimal",
+  "3b240ec4e6df5717": "Tắt",
+  "a520461deea14bce": "Tối thiểu",
   "9c53bd6985434b6b": "Build",
   "6ed51e90d2c55baf": "Plan",
   "9e38d44d094d1f21": [
@@ -36218,23 +36218,23 @@
   "5145e5f0cbd6a98b": "This checkout is no longer available in the selected project and environment.",
   "a1b1741582304d10": "This project has no checkout on this environment.",
   "0ece23c84a555473": "This checkout's environment is no longer available.",
-  "236a3358c0e50ed0": "General",
-  "009cca2f3dd7fb4d": "Chat",
-  "057b5e3a90013be0": "Diffs & pull requests",
-  "6cc80e231e32f6d3": "Keybindings",
-  "c1d65ff684515b18": "Scheduled tasks",
-  "6d094f19f872ffda": "Tools",
-  "d539069ef50b4453": "Source control & issues",
-  "e3c934558953f8ae": "Sharing & access",
+  "236a3358c0e50ed0": "Chung",
+  "009cca2f3dd7fb4d": "Trò chuyện",
+  "057b5e3a90013be0": "Thay đổi và pull request",
+  "6cc80e231e32f6d3": "Phím tắt",
+  "c1d65ff684515b18": "Tác vụ định kỳ",
+  "6d094f19f872ffda": "Công cụ",
+  "d539069ef50b4453": "Quản lý mã nguồn và vấn đề",
+  "e3c934558953f8ae": "Chia sẻ và quyền truy cập",
   "cb42df13dee0dc91": "Secrets",
-  "bc8eac5a8919c85d": "Maintenance",
-  "65be55ab7a5695a0": "Labs",
+  "bc8eac5a8919c85d": "Bảo trì",
+  "65be55ab7a5695a0": "Thử nghiệm",
   "b9048fe222bb7936": "Giới thiệu",
-  "816a5b426cba009e": "Archive",
-  "c9fdb65e43b1029c": "Voice",
-  "b9bb3d505fb6423f": "Source control & issues",
-  "b5833e5aa46f8faa": "Sharing & access",
-  "aba29d437ae25c42": "Preferences",
+  "816a5b426cba009e": "Lưu trữ",
+  "c9fdb65e43b1029c": "Giọng nói",
+  "b9bb3d505fb6423f": "Quản lý mã nguồn và vấn đề",
+  "b5833e5aa46f8faa": "Chia sẻ và quyền truy cập",
+  "aba29d437ae25c42": "Tùy chọn",
   "6eefc4a4a2fea182": "Code",
   "b35682794f0edef1": "Kết nối",
   "b9ffed6cd6a28aed": [
@@ -36331,7 +36331,7 @@
   "06fc34ffaa476b64": "notification sound alert completion input approval desktop",
   "0aa70bdc67e51816": "notification sound quiet completion finished approval input failure",
   "e53926e46882fb86": "notification toast popup completion input approval failure",
-  "6cb68f069d92ec24": "Telemetry",
+  "6cb68f069d92ec24": "Dữ liệu sử dụng",
   "5d54f2709400fd46": "privacy analytics usage data tracking opt out diagnostics crash reports off minimal full",
   "5ac8ffe5a0115823": "locale translation english deutsch german español spanish français french português portuguese brasil brazilian chinese 中文 japanese 日本語 korean 한국어 russian русский swedish svenska sprache idioma langue 语言 言語 언어 язык",
   "c07429ef849c64c3": "timestamp clock locale system browser os 12 hour 24 hour",
@@ -36574,7 +36574,7 @@
   "2fbd421139ce3c29": "Go back",
   "c4828c33d09ed09c": "Go forward",
   "18600b36873c0a35": "T3 Code home",
-  "5afc832c2b411877": "Wrapped 2026",
+  "5afc832c2b411877": "Nhìn lại 2026",
   "aba2fe3ecdb4e1ed": [
     [
       "count",
@@ -36974,7 +36974,7 @@
   ],
   "fe1fbe68bd6d5208": "restarts after the servers",
   "e821adbeb7085e2f": "Later",
-  "d6a3ce01f1a7330f": "This app",
+  "d6a3ce01f1a7330f": "Ứng dụng này",
   "013b586a2034d312": "Restart to update",
   "bf51e139bf7b5f36": "Could not download update",
   "f2b9f0ec0a0cdd88": "Could not start update download",
@@ -37185,7 +37185,7 @@
       }
     }
   ],
-  "3d9a2f6b9c114039": "Providers",
+  "3d9a2f6b9c114039": "Nhà cung cấp",
   "f4baf8deafbb227d": "Skipped",
   "f938bb483eb3d189": "restarts last",
   "c7a96a282279387e": "update T3 Code on that machine",
@@ -37787,17 +37787,17 @@
   "d1e37949be64f38d": "Đóng",
   "38f796092bf8ccab": "Đóng",
   "01b207e2441ffb52": "Show sidebar",
-  "5cf7212ba26f2046": "Resize Sidebar",
-  "8f4c3f16439debac": "Toggle Sidebar",
+  "5cf7212ba26f2046": "Điều chỉnh thanh bên",
+  "8f4c3f16439debac": "Bật/tắt thanh bên",
   "5e7d5c2a89f66d14": "Drag to resize sidebar",
   "0cf0be5f9640aeb9": "Displays the mobile sidebar.",
-  "c0e287e4508ed785": "Toggle Sidebar",
+  "c0e287e4508ed785": "Bật/tắt thanh bên",
   "f1e337dc6545b197": "Clipboard API is unavailable while copying error-message.",
   "5405ebf5286bcdb1": "Failed to copy error-message to the clipboard.",
   "413f7381578f8980": "Copied error",
   "97040363f1f62ee7": "Show details",
-  "69c48a5d233ba2e0": "Notifications",
-  "d714369829c86fd6": "Dismiss notification",
+  "69c48a5d233ba2e0": "Thông báo",
+  "d714369829c86fd6": "Đóng thông báo",
   "4e3651869ea68676": "Setup progress",
   "e7bc1ae8c3cc7ad1": [
     [
@@ -38182,7 +38182,7 @@
       }
     ]
   ],
-  "19ace67a44293eba": "Usage",
+  "19ace67a44293eba": "Mức sử dụng",
   "735721dc1728e03f": [
     "API estimate excludes ",
     {
@@ -40957,7 +40957,7 @@
   "281d3070965b1ad3": "Read completed replies with the play button beside Copy. Hosted providers receive the response text through the selected environment; a local model runs on it.",
   "6245b7bc0bbe2c25": "Read-aloud provider",
   "16686b85fec51704": "System voices",
-  "dae732e30148d98c": "Off",
+  "dae732e30148d98c": "Tắt",
   "d5d3f2346f187a20": "Manage read-aloud key",
   "b4ce3aedbbaf7da7": "Model",
   "22ad648f364e866c": [
@@ -40968,7 +40968,7 @@
     " model that reads replies aloud."
   ],
   "46358e5ef2c56554": "Read-aloud model",
-  "19e2a9ff13a49122": "Voice",
+  "19e2a9ff13a49122": "Giọng nói",
   "eebf4c72cea52c81": "An empty value uses the provider’s default voice.",
   "3a00471c7a24c9ca": "Default",
   "191adbb054026bc0": "Read-aloud voice",
@@ -41279,7 +41279,7 @@
   "f80e32a081fb3147": "Un-settle",
   "afa99739f00a3690": "Share with guest…",
   "7e902de2e09b5afc": "Wake",
-  "232e5d23fb153493": "Archive",
+  "232e5d23fb153493": "Lưu trữ",
   "f9849d33b5718e2e": "Unpin",
   "3929694003d683ca": "Delete…",
   "fcdec2506ba52c87": "Organize",
@@ -42252,7 +42252,7 @@
   "bac62ec12d456c64": "Start with every session",
   "18865b1ff5d8d40d": "Agents otherwise start it when they first use one of its tools. Turn this on for a server that watches files or opens a port.",
   "9fe2138f65f17c92": "Custom",
-  "e72c1b0a9ef2ff0c": "Full",
+  "e72c1b0a9ef2ff0c": "Đầy đủ",
   "327e882f6ded4e7d": "Liên kết ghép nối này đã được sử dụng, thu hồi hoặc hết hạn.",
   "bfd1e67fefb16ecf": "Can read and change files",
   "708b84cb718f782b": "Can let other devices in",
